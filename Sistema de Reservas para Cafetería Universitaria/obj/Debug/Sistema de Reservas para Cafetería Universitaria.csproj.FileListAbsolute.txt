@@ -1,0 +1,7 @@
+C:\Users\josef\source\repos\Sistema de Reservas para Cafetería Universitaria\Sistema de Reservas para Cafetería Universitaria\bin\Debug\Sistema de Reservas para Cafetería Universitaria.exe.config
+C:\Users\josef\source\repos\Sistema de Reservas para Cafetería Universitaria\Sistema de Reservas para Cafetería Universitaria\bin\Debug\Sistema de Reservas para Cafetería Universitaria.exe
+C:\Users\josef\source\repos\Sistema de Reservas para Cafetería Universitaria\Sistema de Reservas para Cafetería Universitaria\bin\Debug\Sistema de Reservas para Cafetería Universitaria.pdb
+C:\Users\josef\source\repos\Sistema de Reservas para Cafetería Universitaria\Sistema de Reservas para Cafetería Universitaria\obj\Debug\Sistema de Reservas para Cafetería Universitaria.csproj.AssemblyReference.cache
+C:\Users\josef\source\repos\Sistema de Reservas para Cafetería Universitaria\Sistema de Reservas para Cafetería Universitaria\obj\Debug\Sistema de Reservas para Cafetería Universitaria.csproj.CoreCompileInputs.cache
+C:\Users\josef\source\repos\Sistema de Reservas para Cafetería Universitaria\Sistema de Reservas para Cafetería Universitaria\obj\Debug\Sistema de Reservas para Cafetería Universitaria.exe
+C:\Users\josef\source\repos\Sistema de Reservas para Cafetería Universitaria\Sistema de Reservas para Cafetería Universitaria\obj\Debug\Sistema de Reservas para Cafetería Universitaria.pdb
